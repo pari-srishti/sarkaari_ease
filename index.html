@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarkaari-Ease — Prepare Before You Visit</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%93%8B</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="tricolor-thread"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="seal-mark" aria-hidden="true">
+          <svg viewBox="0 0 60 60" width="44" height="44">
+            <circle cx="30" cy="30" r="28" fill="none" stroke="#D4A017" stroke-width="1.5"/>
+            <circle cx="30" cy="30" r="23" fill="none" stroke="#D4A017" stroke-width="1"/>
+            <path d="M20 31 L27 38 L41 22" fill="none" stroke="#D4A017" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sarkaari-Ease</span>
+          <span class="brand-tagline" data-i18n="brandTagline">Educational Pre-Visit Guide</span>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <span class="lang-label" data-i18n="langLabel">भाषा / Language</span>
+        <select class="lang-select" id="langSelect" aria-label="Select language">
+          <option value="en">English</option>
+          <option value="hi">हिंदी</option>
+          <option value="kn">ಕನ್ನಡ</option>
+          <option value="ta">தமிழ்</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow" data-i18n="heroEyebrow">Not a portal. Not storage. A teacher.</p>
+      <h1 class="hero-headline" data-i18n="heroHeadline">Prepare once.<br>Visit once.</h1>
+      <p class="hero-sub" data-i18n="heroSub">Sarkaari-Ease translates government procedure into plain steps, in your language, before you leave the house — so you don't have to go back a second time.</p>
+
+      <div class="verify-badge">
+        <svg viewBox="0 0 120 120" width="88" height="88" class="verify-ring">
+          <defs>
+            <path id="ringPath" d="M 60,60 m -46,0 a 46,46 0 1,1 92,0 a 46,46 0 1,1 -92,0" />
+          </defs>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="#C17817" stroke-width="1"/>
+          <text font-size="8.3" letter-spacing="2.5" fill="#C17817" font-family="'Source Sans 3', sans-serif" font-weight="600">
+            <textPath href="#ringPath" startOffset="0%">
+              VERIFIED RULES ONLY &#8226; NO GUESSWORK &#8226; 24/7 GUIDANCE &#8226;
+            </textPath>
+          </text>
+          <circle cx="60" cy="60" r="30" fill="none" stroke="#0B2545" stroke-width="1"/>
+        </svg>
+        <div class="verify-text">
+          <strong data-i18n="verifyStrong">AI guidance, on a leash.</strong>
+          <span data-i18n="verifyDesc">Answers only from confirmed official procedure — never a guess.</span>
+        </div>
+        <button class="speak-btn" id="speakBtn" aria-label="Read this page aloud">
+  🔊 <span data-i18n="speakLabel">Listen to this page</span>
+</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="services-section">
+    <div class="section-heading">
+      <span class="section-index" data-i18n="sectionIndex">Start here</span>
+      <h2 data-i18n="sectionHeading">Choose the service you need</h2>
+    </div>
+
+    <div class="service-grid">
+
+      <a href="passport.html" class="service-card" data-accent="navy">
+        <div class="card-top">
+          <span class="ref-code">FORM · PPT&#8209;01</span>
+          <span class="card-icon">🛂</span>
+        </div>
+        <h3 data-i18n="passportTitle">Passport</h3>
+        <p data-i18n="passportDesc">New application, renewal, or address change — know every document before you queue.</p>
+        <div class="card-footer">
+          <span class="dept-tag" data-i18n="passportDept">Ministry of External Affairs</span>
+          <span class="card-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="aadhaar.html" class="service-card" data-accent="maroon">
+        <div class="card-top">
+          <span class="ref-code">FORM · UID&#8209;02</span>
+          <span class="card-icon">🪪</span>
+        </div>
+        <h3 data-i18n="aadhaarTitle">Aadhaar Card</h3>
+        <p data-i18n="aadhaarDesc">Enrolment, corrections, or updates — the exact proofs accepted at your centre.</p>
+        <div class="card-footer">
+          <span class="dept-tag" data-i18n="aadhaarDept">UIDAI</span>
+          <span class="card-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="driving-license.html" class="service-card" data-accent="forest">
+        <div class="card-top">
+          <span class="ref-code">FORM · DL&#8209;04</span>
+          <span class="card-icon">🚗</span>
+        </div>
+        <h3 data-i18n="dlTitle">Driving License</h3>
+        <p data-i18n="dlDesc">Learner's permit to renewal — including the test slots people forget to book.</p>
+        <div class="card-footer">
+          <span class="dept-tag" data-i18n="dlDept">Regional Transport Office</span>
+          <span class="card-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="ration-card.html" class="service-card" data-accent="gold">
+        <div class="card-top">
+          <span class="ref-code">FORM · RC&#8209;07</span>
+          <span class="card-icon">🏠</span>
+        </div>
+        <h3 data-i18n="rcTitle">Ration Card</h3>
+        <p data-i18n="rcDesc">New family entries, address transfer, and the income proofs each state actually asks for.</p>
+        <div class="card-footer">
+          <span class="dept-tag" data-i18n="rcDept">Dept. of Food &amp; Civil Supplies</span>
+          <span class="card-arrow">→</span>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="disclaimer" data-i18n="footerDisclaimer">
+      <strong>Independent educational resource.</strong> Sarkaari-Ease is not affiliated with any government body and does not store, submit, or process official documents. It exists solely to help you prepare.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

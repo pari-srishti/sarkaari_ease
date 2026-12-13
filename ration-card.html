@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ration Card — Sarkaari-Ease</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%93%8B</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="tricolor-thread"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" style="text-decoration:none;">
+        <div class="seal-mark" aria-hidden="true">
+          <svg viewBox="0 0 60 60" width="44" height="44">
+            <circle cx="30" cy="30" r="28" fill="none" stroke="#D4A017" stroke-width="1.5"/>
+            <circle cx="30" cy="30" r="23" fill="none" stroke="#D4A017" stroke-width="1"/>
+            <path d="M20 31 L27 38 L41 22" fill="none" stroke="#D4A017" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sarkaari-Ease</span>
+          <span class="brand-tagline">Educational Pre-Visit Guide</span>
+        </div>
+      </a>
+      <a href="index.html" class="back-link">← All services</a>
+    </div>
+  </header>
+
+  <section class="detail-hero" data-accent="gold">
+    <div class="detail-hero-inner">
+      <span class="ref-code">FORM · RC&#8209;07</span>
+      <h1>🏠 Ration Card</h1>
+      <p>New family entries, address transfer, or fresh applications — the proofs each state actually asks for.</p>
+      <div class="quick-facts">
+        <button class="locate-btn" data-query="Ration Card Office">📍 Find nearest office</button>
+        <span class="fact-pill">💰 <strong>Free</strong> under NFSA</span>
+        <span class="fact-pill">🖨️ <strong>₹5–25</strong> card printing (some states)</span>
+        <span class="fact-pill">⏱ <strong>30–90 days</strong> processing</span>
+      </div>
+      <button class="speak-btn" id="speakBtn" aria-label="Read this page aloud">🔊 Listen to this page</button>
+    </div>
+  </section>
+
+  <main class="detail-main">
+
+    <section class="progress-panel">
+      <div class="progress-header">
+        <h2>Your checklist</h2>
+        <span class="progress-count"><span id="progressDone">0</span> of <span id="progressTotal">0</span> ready</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-hint">Tick off each item as you gather it. Your progress is saved automatically on this device.</p>
+    </section>
+
+    <section class="checklist-section">
+      <div class="checklist-group">
+        <h3 class="group-title">Family &amp; identity proof</h3>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-1">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Aadhaar of all family members</strong>
+            <small>Every member being added needs their own Aadhaar copy.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-2">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Passport-size photo of head of family</strong>
+            <small>Some states require this on the application form itself.</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="checklist-group">
+        <h3 class="group-title">Income &amp; address proof</h3>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-3">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Income certificate</strong>
+            <small>Issued by your local tehsildar/revenue office — needed to determine your card category (APL/BPL).</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-4">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Proof of current address</strong>
+            <small>Utility bill or rent agreement — must match the address on your application.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-5">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Surrender certificate (if transferring from another state)</strong>
+            <small>You must cancel your old ration card before a new one can be issued.</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="checklist-group">
+        <h3 class="group-title">Often forgotten</h3>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-6">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Bank account details of head of family</strong>
+            <small>Many states now require this to link subsidy transfers directly.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="rc-7">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Gas connection details</strong>
+            <small>Some states cross-check LPG connections against ration card entries.</small>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <section class="process-section">
+      <h3 class="group-title">How to apply — Online vs Offline</h3>
+      <div class="process-tabs">
+        <button class="tab-btn active" data-tab="online">💻 Online</button>
+        <button class="tab-btn" data-tab="offline">🏢 Offline</button>
+      </div>
+
+      <div class="process-panel" data-panel="online">
+        <ol class="process-steps">
+          <li><strong>Visit your state's Food &amp; Civil Supplies Department portal</strong> Ration cards are managed at the state level — there's no single national portal.</li>
+          <li><strong>Register and create a PDS account</strong> Using your mobile number and email.</li>
+          <li><strong>Fill the "New Ration Card" application</strong> Enter family member details and upload Aadhaar copies for everyone in the household.</li>
+          <li><strong>Upload income certificate and address proof</strong> These determine your card category (APL, BPL, or AAY).</li>
+          <li><strong>Pay any applicable fee and submit</strong> Track your application status online using the reference number provided.</li>
+        </ol>
+        <div class="fee-note">
+          <strong>Payment required:</strong> Generally free under the National Food Security Act (NFSA) — some states charge a small ₹5–25 stationery fee for printing the physical card. <em>Rules and portals differ by state; search "[your state] ration card apply online" to find your specific department's site.</em>
+        </div>
+      </div>
+
+      <div class="process-panel" data-panel="offline" hidden>
+        <ol class="process-steps">
+          <li><strong>Visit your nearest Fair Price Shop, Tehsildar, or Food &amp; Civil Supplies office</strong> Some areas also accept applications at the Gram Panchayat or Block Development office.</li>
+          <li><strong>Collect and fill the physical application form</strong> Available at the office counter.</li>
+          <li><strong>Attach required documents</strong> Aadhaar of all family members, income certificate, and address proof.</li>
+          <li><strong>Submit the form and get a reference number</strong> Use this to track your application status later.</li>
+          <li><strong>Await verification visit</strong> An official may visit your residence to confirm household details before the card is issued.</li>
+        </ol>
+        <div class="fee-note">
+          <strong>Payment required:</strong> Same as online — free under NFSA, with a possible small stationery fee for the physical card, paid at the counter. <em>Offline applications typically take longer to process (30–60 days) than online ones due to manual verification queues.</em>
+        </div>
+      </div>
+    </section>
+
+    <section class="sample-form-section">
+      <h3 class="group-title">Sample filled form (reference)</h3>
+      <div class="sample-form">
+        <div class="sample-form-header">
+          <span>RATION CARD APPLICATION — SAMPLE</span>
+          <span class="sample-badge">FOR REFERENCE ONLY</span>
+        </div>
+        <div class="sample-field">
+          <label>Head of Family</label>
+          <div class="sample-value">LAKSHMI IYER</div>
+        </div>
+        <div class="sample-field">
+          <label>Number of Family Members</label>
+          <div class="sample-value">4</div>
+        </div>
+        <div class="sample-field">
+          <label>Category Applied For</label>
+          <div class="sample-value">APL (Above Poverty Line)</div>
+        </div>
+        <div class="sample-field">
+          <label>Income Certificate No.</label>
+          <div class="sample-value">KA/INC/2026/119302</div>
+        </div>
+        <div class="sample-field">
+          <label>Present Address</label>
+          <div class="sample-value">9, 2nd Main, HSR Layout, Bengaluru, Karnataka — 560102</div>
+        </div>
+      </div>
+      <p class="sample-note">This is a mock example showing correct formatting — never copy real personal details into a shared or public document.</p>
+    </section>
+
+    <section class="tutorial-section">
+      <h3 class="group-title">Tutorial video</h3>
+      <div class="video-embed">
+        <iframe
+          src="https://www.youtube.com/embed/18DHNL4yUtQ"
+          title="Ration Card Application — Step-by-Step Walkthrough"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="ai-help-banner">
+      <div class="ai-help-text">
+        <strong>Not sure which category applies to your family?</strong>
+        <span>Ask the guide — it only answers from verified state food department rules.</span>
+      </div>
+      <a href="chatbot.html" class="ai-help-btn">Ask the Guide →</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="disclaimer">
+      <strong>Independent educational resource.</strong> Sarkaari-Ease is not affiliated with any government body and does not store, submit, or process official documents. It exists solely to help you prepare.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passport — Sarkaari-Ease</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%93%8B</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="tricolor-thread"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" style="text-decoration:none;">
+        <div class="seal-mark" aria-hidden="true">
+          <svg viewBox="0 0 60 60" width="44" height="44">
+            <circle cx="30" cy="30" r="28" fill="none" stroke="#D4A017" stroke-width="1.5"/>
+            <circle cx="30" cy="30" r="23" fill="none" stroke="#D4A017" stroke-width="1"/>
+            <path d="M20 31 L27 38 L41 22" fill="none" stroke="#D4A017" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sarkaari-Ease</span>
+          <span class="brand-tagline">Educational Pre-Visit Guide</span>
+        </div>
+      </a>
+      <a href="index.html" class="back-link">← All services</a>
+    </div>
+  </header>
+
+  <section class="detail-hero" data-accent="navy">
+    <div class="detail-hero-inner">
+      <span class="ref-code">FORM · PPT&#8209;01</span>
+      <h1>🛂 Passport</h1>
+      <p>Everything you need in hand before you set foot in the Passport Seva Kendra.</p>
+      <div class="quick-facts">
+        <div class="detail-hero-inner">
+  <span class="ref-code">FORM · PPT&#8209;01</span>
+  <h1>🛂 Passport</h1>
+  <p>Everything you need in hand before you set foot in the Passport Seva Kendra.</p>
+  <div class="quick-facts">
+    <span class="fact-pill">💰 <strong>₹2,500–3,500</strong> normal fee</span>
+    <span class="fact-pill">⚡ <strong>+₹2,000</strong> for Tatkal</span>
+    <span class="fact-pill">⏱ <strong>10–15 days</strong> normal · 1–3 Tatkal</span>
+  </div>
+  <button class="locate-btn" data-query="Passport Seva Kendra">📍 Find nearest office</button>
+  <button class="speak-btn" id="speakBtn" aria-label="Read this page aloud">🔊 Listen to this page</button>
+</div>
+        <span class="fact-pill">💰 <strong>₹2,500–3,500</strong> normal fee</span>
+        <span class="fact-pill">⚡ <strong>+₹2,000</strong> for Tatkal</span>
+        <span class="fact-pill">⏱ <strong>10–15 days</strong> normal · 1–3 Tatkal</span>
+      </div>
+      <button class="speak-btn" id="speakBtn" aria-label="Read this page aloud">🔊 Listen to this page</button>
+    </div>
+  </section>
+
+  <main class="detail-main">
+
+    <section class="progress-panel">
+      <div class="progress-header">
+        <h2>Your checklist</h2>
+        <span class="progress-count"><span id="progressDone">0</span> of <span id="progressTotal">0</span> ready</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-hint">Tick off each item as you gather it. Your progress is saved automatically on this device.</p>
+    </section>
+
+    <section class="checklist-section">
+      <div class="checklist-group">
+        <h3 class="group-title">Identity &amp; address proof</h3>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-1">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Aadhaar Card</strong>
+            <small>Original + one self-attested photocopy. Address on Aadhaar must match your application.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-2">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Proof of Date of Birth</strong>
+            <small>Birth certificate, or 10th-grade marksheet showing your DOB.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-3">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Passport-size photograph</strong>
+            <small>2 recent photos, white background, 2x2 inches — most centres also photograph you on-site.</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="checklist-group">
+        <h3 class="group-title">Application &amp; fees</h3>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-4">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Online application confirmation slip</strong>
+            <small>Print the ARN (Application Reference Number) page after booking your appointment online.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-5">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Fee payment receipt</strong>
+            <small>If not paid online, keep a demand draft ready — check your centre's accepted payment modes.</small>
+          </span>
+        </label>
+      </div>
+
+      <div class="checklist-group">
+        <h3 class="group-title">Often forgotten</h3>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-6">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Original + photocopy of every document</strong>
+            <small>Officials verify originals but keep photocopies on file — bring both, every time.</small>
+          </span>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" class="check-input" data-id="ppt-7">
+          <span class="check-box"></span>
+          <span class="check-text">
+            <strong>Annexure forms (if applicable)</strong>
+            <small>Minors, name changes, or lost passports need extra annexures — check the specific list for your case.</small>
+          </span>
+        </label>
+      </div>
+    </section>
+    <section class="precheck-section">
+  <h3 class="group-title">Smart Pre-Check — will you be turned away?</h3>
+  <p class="precheck-intro">Answer a few quick questions and get instant, specific flags for likely issues — before you queue at the office.</p>
+
+  <form class="precheck-form" data-service="passport">
+    <div class="precheck-q">
+      <label>Does the address on your Aadhaar match your current residential address?</label>
+      <div class="precheck-options">
+        <label><input type="radio" name="q1" value="yes" checked> Yes</label>
+        <label><input type="radio" name="q1" value="no"> No</label>
+      </div>
+    </div>
+
+    <div class="precheck-q">
+      <label>Is this a fresh passport or a renewal?</label>
+      <div class="precheck-options">
+        <label><input type="radio" name="q2" value="fresh" checked> Fresh</label>
+        <label><input type="radio" name="q2" value="renewal"> Renewal</label>
+      </div>
+    </div>
+
+    <div class="precheck-q">
+      <label>Has your name changed since your last official ID (e.g. marriage)?</label>
+      <div class="precheck-options">
+        <label><input type="radio" name="q3" value="no" checked> No</label>
+        <label><input type="radio" name="q3" value="yes"> Yes</label>
+      </div>
+    </div>
+
+    <div class="precheck-q">
+      <label>Is this application for a minor (under 18)?</label>
+      <div class="precheck-options">
+        <label><input type="radio" name="q4" value="no" checked> No</label>
+        <label><input type="radio" name="q4" value="yes"> Yes</label>
+      </div>
+    </div>
+
+    <button type="submit" class="precheck-btn">Check My Documents</button>
+  </form>
+  <div class="precheck-result" hidden></div>
+</section>
+
+    <section class="process-section">
+      <h3 class="group-title">How to apply — Online vs Offline</h3>
+      <div class="process-tabs">
+        <button class="tab-btn active" data-tab="online">💻 Online</button>
+        <button class="tab-btn" data-tab="offline">🏦 Partial Offline</button>
+      </div>
+
+      <div class="process-panel" data-panel="online">
+        <ol class="process-steps">
+          <li><strong>Register on the Passport Seva Portal</strong> Create an account with your email and mobile number at passportindia.gov.in.</li>
+          <li><strong>Fill the application form online</strong> Enter personal details, address, and choose Fresh, Renewal, or Tatkal.</li>
+          <li><strong>Pay the fee online</strong> Use debit/credit card, net banking, or UPI. Payment must be completed before booking an appointment.</li>
+          <li><strong>Book your PSK/POPSK appointment</strong> Choose your nearest Passport Seva Kendra or Post Office PSK and an available time slot.</li>
+          <li><strong>Visit on your appointment date</strong> Bring all originals + photocopies for document verification, biometrics, and photograph capture.</li>
+        </ol>
+        <div class="fee-note">
+          <strong>Payment required:</strong> Yes — the application fee must be paid online before an appointment can be booked. Tatkal applicants pay the normal fee online; if approved, any balance is paid at the PSK. <em>Fees are revised periodically by the Ministry of External Affairs — always confirm the current amount on the official Passport Seva fee calculator before paying.</em>
+        </div>
+      </div>
+
+      <div class="process-panel" data-panel="offline" hidden>
+        <ol class="process-steps">
+          <li><strong>Generate an SBI e-challan</strong> On the Passport Seva Portal, choose the offline (challan) payment option instead of paying by card.</li>
+          <li><strong>Pay cash at any SBI branch</strong> Visit an SBI branch with the printed challan and pay the fee in cash. Payment is only valid 3 hours after the challan is generated, and remains valid for 85 days.</li>
+          <li><strong>Book your appointment online</strong> Appointment booking itself must still be done through the portal — there is no fully in-person application route for a fresh passport.</li>
+          <li><strong>Visit your PSK/POPSK on the scheduled date</strong> Same document verification and biometric process as the online route.</li>
+        </ol>
+        <div class="fee-note">
+          <strong>Payment required:</strong> Yes, in cash at the bank instead of online. <em>This isn't a fully offline process — appointment booking always happens on the Passport Seva Portal, even if you pay via bank challan.</em>
+        </div>
+      </div>
+    </section>
+
+    <section class="sample-form-section">
+      <h3 class="group-title">Sample filled form (reference)</h3>
+      <div class="sample-form">
+        <div class="sample-form-header">
+          <span>PASSPORT APPLICATION FORM — SAMPLE</span>
+          <span class="sample-badge">FOR REFERENCE ONLY</span>
+        </div>
+        <div class="sample-field">
+          <label>Full Name (as per Aadhaar)</label>
+          <div class="sample-value">RAVI KUMAR SHARMA</div>
+        </div>
+        <div class="sample-field">
+          <label>Date of Birth</label>
+          <div class="sample-value">14 / 03 / 1998</div>
+        </div>
+        <div class="sample-field">
+          <label>Aadhaar Number</label>
+          <div class="sample-value">XXXX XXXX 4821</div>
+        </div>
+        <div class="sample-field">
+          <label>Present Address</label>
+          <div class="sample-value">42, MG Road, Indiranagar, Bengaluru, Karnataka — 560038</div>
+        </div>
+        <div class="sample-field">
+          <label>Application Type</label>
+          <div class="sample-value">Fresh Passport — Normal</div>
+        </div>
+      </div>
+      <p class="sample-note">This is a mock example showing correct formatting — never copy real personal details into a shared or public document.</p>
+    </section>
+
+    <section class="tutorial-section">
+      <h3 class="group-title">Tutorial video</h3>
+      <div class="video-embed">
+        <iframe
+          src="https://www.youtube.com/embed/xeZ8NzqJKNc"
+          title="Passport Seva Kendra — Step-by-Step Walkthrough"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="ai-help-banner">
+      <div class="ai-help-text">
+        <strong>Not sure which annexure applies to you?</strong>
+        <span>Ask the guide — it only answers from verified passport rules.</span>
+      </div>
+      <a href="chatbot.html" class="ai-help-btn">Ask the Guide →</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="disclaimer">
+      <strong>Independent educational resource.</strong> Sarkaari-Ease is not affiliated with any government body and does not store, submit, or process official documents. It exists solely to help you prepare.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
